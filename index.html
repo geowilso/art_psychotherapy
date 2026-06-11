@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seana Wilson Therapy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="logo">Seana Wilson</div>
+    <button class="menu-button" onclick="toggleMenu()">Contents</button>
+  </header>
+
+  <nav class="menu-overlay" id="menu">
+    <button class="close-button" onclick="toggleMenu()">Close</button>
+    <a href="#about" onclick="toggleMenu()">About Me</a>
+    <a href="#psychotherapy" onclick="toggleMenu()">Psychotherapy</a>
+    <a href="#art-therapy" onclick="toggleMenu()">Art Therapy</a>
+    <a href="#feedback" onclick="toggleMenu()">Feedback</a>
+    <a href="#price" onclick="toggleMenu()">Price</a>
+    <a href="#book" onclick="toggleMenu()">Book</a>
+    <a href="#contact" onclick="toggleMenu()">Contact</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Psychotherapy & Art Therapy</p>
+        <h1>A calm space to be heard, understood, and gently untangled.</h1>
+        <p>
+          Seana Wilson offers thoughtful psychotherapy and creative art therapy
+          for people looking for support, clarity, and a kinder relationship
+          with themselves.
+        </p>
+        <a href="#book" class="button">Book a consultation</a>
+      </div>
+
+      <div class="hero-image">
+        <span>Image space</span>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        I’m Seana, a therapist offering a warm, grounded and creative approach
+        to emotional wellbeing. My work is gentle, collaborative and shaped
+        around each person’s needs.
+      </p>
+    </section>
+
+    <section id="psychotherapy" class="section split">
+      <div>
+        <h2>Psychotherapy</h2>
+        <p>
+          Psychotherapy offers a confidential space to explore thoughts,
+          feelings, relationships, patterns and life experiences at your own
+          pace.
+        </p>
+      </div>
+      <div class="note-card">
+        “You do not need to have the right words before you begin.”
+      </div>
+    </section>
+
+    <section id="art-therapy" class="section split">
+      <div>
+        <h2>Art Therapy</h2>
+        <p>
+          Art therapy can help when feelings are difficult to put into words.
+          No artistic skill is needed — only curiosity and a willingness to
+          explore.
+        </p>
+      </div>
+      <div class="note-card quirky">
+        Paint, scribble, pause, breathe.
+      </div>
+    </section>
+
+    <section id="feedback" class="section">
+      <h2>Client Feedback</h2>
+      <div class="quotes">
+        <blockquote>
+          “Seana helped me feel safe enough to talk honestly.”
+        </blockquote>
+        <blockquote>
+          “The art therapy sessions gave me a new way to understand myself.”
+        </blockquote>
+        <blockquote>
+          “Kind, patient and deeply thoughtful.”
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="price" class="section price-box">
+      <h2>Price</h2>
+      <p>Individual therapy sessions from <strong>£60</strong>.</p>
+      <p>Concession spaces may be available — please ask.</p>
+    </section>
+
+    <section id="book" class="section">
+      <h2>Book</h2>
+      <p>
+        To arrange an initial consultation, please get in touch by email or
+        phone. I’ll usually respond within a few working days.
+      </p>
+      <a href="mailto:Seana@example.com" class="button">Email Seana</a>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:Seana@example.com">Seana@example.com</a></p>
+      <p>Phone: <a href="tel:+447000000000">07000 000000</a></p>
+      <p>Location: Online and in-person sessions available</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© Seana Wilson Therapy</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("menu").classList.toggle("open");
+    }
+  </script>
+
+</body>
+</html>
