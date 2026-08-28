@@ -1,131 +1,604 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Seana Wilson Therapy</title>
+
+  <meta
+    name="description"
+    content="Seana Wilson is an Integrative Art Psychotherapist offering art therapy and talking therapy for adults."
+  />
+
+  <title>Seana Wilson | Art Psychotherapist</title>
+
   <link rel="stylesheet" href="style.css" />
 </head>
+
+
 <body>
 
+  <!-- HEADER -->
   <header class="site-header">
-    <div class="logo">Seana Wilson</div>
-    <button class="menu-button" onclick="toggleMenu()">Contents</button>
+
+    <a href="#top" class="logo">
+      <span>Seana Wilson</span>
+      <small>Art Psychotherapist</small>
+    </a>
+
+    <button
+      class="menu-button"
+      type="button"
+      aria-label="Open menu"
+      onclick="toggleMenu()"
+    >
+      Contents
+    </button>
+
   </header>
 
+
+  <!-- MENU -->
   <nav class="menu-overlay" id="menu">
-    <button class="close-button" onclick="toggleMenu()">Close</button>
-    <a href="#about" onclick="toggleMenu()">About Me</a>
-    <a href="#psychotherapy" onclick="toggleMenu()">Psychotherapy</a>
-    <a href="#art-therapy" onclick="toggleMenu()">Art Therapy</a>
+
+    <button
+      class="close-button"
+      type="button"
+      aria-label="Close menu"
+      onclick="toggleMenu()"
+    >
+      Close
+    </button>
+
+    <a href="#about" onclick="toggleMenu()">About</a>
+    <a href="#therapy" onclick="toggleMenu()">Art Therapy</a>
+    <a href="#process" onclick="toggleMenu()">The Process</a>
     <a href="#feedback" onclick="toggleMenu()">Feedback</a>
-    <a href="#price" onclick="toggleMenu()">Price</a>
-    <a href="#book" onclick="toggleMenu()">Book</a>
+    <a href="#faq" onclick="toggleMenu()">Questions</a>
+    <a href="#fees" onclick="toggleMenu()">Fees</a>
     <a href="#contact" onclick="toggleMenu()">Contact</a>
+
   </nav>
 
-  <main>
+
+  <main id="top">
+
+    <!-- HERO -->
     <section class="hero">
+
       <div class="hero-text">
-        <p class="eyebrow">Psychotherapy & Art Therapy</p>
-        <h1>A calm space to be heard, understood, and gently untangled.</h1>
-        <p>
-          Seana Wilson offers thoughtful psychotherapy and creative art therapy
-          for people looking for support, clarity, and a kinder relationship
-          with themselves.
+
+        <p class="eyebrow">
+          Integrative Art Psychotherapy
         </p>
-        <a href="#book" class="button">Book a consultation</a>
-      </div>
 
-      <div class="hero-image">
-        <span>Image space</span>
-      </div>
-    </section>
+        <h1>
+          A space to talk, create and make sense of what you’re feeling.
+        </h1>
 
-    <section id="about" class="section">
-      <h2>About Me</h2>
-      <p>
-        I’m Seana, a therapist offering a warm, grounded and creative approach
-        to emotional wellbeing. My work is gentle, collaborative and shaped
-        around each person’s needs.
-      </p>
-    </section>
-
-    <section id="psychotherapy" class="section split">
-      <div>
-        <h2>Psychotherapy</h2>
-        <p>
-          Psychotherapy offers a confidential space to explore thoughts,
-          feelings, relationships, patterns and life experiences at your own
-          pace.
+        <p class="hero-intro">
+          I work with adults experiencing stress, depression, trauma,
+          grief, anxiety and challenging transitions in life.
         </p>
-      </div>
-      <div class="note-card">
-        “You do not need to have the right words before you begin.”
-      </div>
-    </section>
 
-    <section id="art-therapy" class="section split">
-      <div>
-        <h2>Art Therapy</h2>
         <p>
-          Art therapy can help when feelings are difficult to put into words.
-          No artistic skill is needed — only curiosity and a willingness to
-          explore.
+          Sessions combine talking therapy with opportunities to create
+          and reflect using art materials, offering different ways to
+          explore thoughts and feelings that may be difficult to put
+          into words.
         </p>
+
+        <a href="#contact" class="button">
+          Arrange a first session
+        </a>
+
       </div>
-      <div class="note-card quirky">
-        Paint, scribble, pause, breathe.
+
+
+      <div class="hero-visual">
+
+        <div class="hero-colour-block"></div>
+
+        <img
+          src="assets/seana-headshot.jpg"
+          alt="Seana Wilson"
+          class="hero-photo"
+        />
+
+        <div class="hero-label">
+
+          <span>Seana Wilson</span>
+
+          <small>
+            Art Psychotherapist
+          </small>
+
+        </div>
+
       </div>
+
     </section>
 
-    <section id="feedback" class="section">
-      <h2>Client Feedback</h2>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about-section">
+
+      <div class="section-heading">
+
+        <p class="section-number">
+          01
+        </p>
+
+        <h2>
+          About Me
+        </h2>
+
+      </div>
+
+
+      <div class="about-grid">
+
+        <div class="about-copy">
+
+          <p class="large-copy">
+            I am an Integrative Art Psychotherapist, which means my work
+            is informed by multiple therapeutic theories and approaches.
+          </p>
+
+          <p>
+            I am passionate about how imagination and creativity can
+            help us connect to our emotions, give insight, and process
+            difficult thoughts, experiences and feelings in a safe
+            space.
+          </p>
+
+          <p>
+            The focus is you. Sessions are tailored to help you know
+            yourself better, explore past hurts and disappointments,
+            and understand how they may be affecting the choices you
+            make today.
+          </p>
+
+        </div>
+
+
+        <div class="credentials-card">
+
+          <p class="eyebrow">
+            Qualifications & Registration
+          </p>
+
+          <ul>
+
+            <li>
+              MA Integrative Art Psychotherapy —
+              Institute of Art in Therapy and Education
+            </li>
+
+            <li>
+              MA Fine Art —
+              Cass School of Art and Architecture
+            </li>
+
+            <li>
+              MA Applied Imagination —
+              Central Saint Martins
+            </li>
+
+            <li>
+              Enhanced DBS Check
+            </li>
+
+            <li>
+              HCPC registered
+            </li>
+
+            <li>
+              BAAT registered
+            </li>
+
+            <li>
+              Working towards UKCP accreditation
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ART THERAPY -->
+    <section id="therapy" class="section therapy-section">
+
+      <div class="therapy-image-wrap">
+
+        <div class="art-block art-block-one"></div>
+
+        <img
+          src="assets/artwork-orange.jpg"
+          alt="Abstract artwork created using paint"
+          class="therapy-image"
+        />
+
+      </div>
+
+
+      <div class="therapy-copy">
+
+        <p class="section-number">
+          02
+        </p>
+
+        <h2>
+          What is Art Therapy?
+        </h2>
+
+        <p class="large-copy">
+          There is no single way to work through difficult feelings.
+          Sometimes different ways of thinking and expressing ourselves
+          can help us understand what is happening beneath the surface.
+        </p>
+
+        <p>
+          We might work with dreams, drawing, painting, images,
+          metaphor, sand tray work, re-enactment or ritual.
+        </p>
+
+        <p>
+          You can choose how you want to express yourself. You are the
+          expert in your own life, and my role is to work alongside you
+          in a safe, affirming and non-judgemental space.
+        </p>
+
+        <div class="pull-quote">
+          “Nothing you create is wrong.”
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PROCESS -->
+    <section id="process" class="section process-section">
+
+      <div class="section-heading">
+
+        <p class="section-number">
+          03
+        </p>
+
+        <h2>
+          How sessions can look
+        </h2>
+
+      </div>
+
+
+      <div class="process-grid">
+
+        <div class="process-card">
+
+          <span>
+            Talk
+          </span>
+
+          <p>
+            Sometimes a session may simply involve talking and
+            reflecting together.
+          </p>
+
+        </div>
+
+
+        <div class="process-card">
+
+          <span>
+            Create
+          </span>
+
+          <p>
+            Art materials can offer another way to express experiences
+            that are difficult to describe.
+          </p>
+
+        </div>
+
+
+        <div class="process-card">
+
+          <span>
+            Reflect
+          </span>
+
+          <p>
+            We can explore what appears through the process and what it
+            might mean for you.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="image-strip">
+
+        <img
+          src="assets/art-materials.jpg"
+          alt="Art materials"
+        />
+
+        <img
+          src="assets/stones.jpg"
+          alt="Decorated stones and shells used in creative therapy"
+        />
+
+        <img
+          src="assets/art-process.jpg"
+          alt="Hands working creatively with art materials"
+        />
+
+      </div>
+
+    </section>
+
+
+    <!-- FEEDBACK -->
+    <section id="feedback" class="section feedback-section">
+
+      <div class="section-heading">
+
+        <p class="section-number">
+          04
+        </p>
+
+        <h2>
+          Feedback
+        </h2>
+
+      </div>
+
+
       <div class="quotes">
+
         <blockquote>
-          “Seana helped me feel safe enough to talk honestly.”
+
+          <p>
+            “I go away feeling more relieved and relaxed and impressed
+            about my work.”
+          </p>
+
+          <footer>
+            One-to-one session, 2026
+          </footer>
+
         </blockquote>
-        <blockquote>
-          “The art therapy sessions gave me a new way to understand myself.”
+
+
+        <blockquote class="featured-quote">
+
+          <p>
+            “Nothing you create is wrong.”
+          </p>
+
+          <p>
+            “I loved creating the art itself. It made me feel liberated
+            and free. I felt really connected to everyone else in the
+            group and most of all, felt held in the space by Seana.”
+          </p>
+
+          <footer>
+            Group art session, 2025
+          </footer>
+
         </blockquote>
-        <blockquote>
-          “Kind, patient and deeply thoughtful.”
-        </blockquote>
+
       </div>
+
     </section>
 
-    <section id="price" class="section price-box">
-      <h2>Price</h2>
-      <p>Individual therapy sessions from <strong>£60</strong>.</p>
-      <p>Concession spaces may be available — please ask.</p>
+
+    <!-- FAQ -->
+    <section id="faq" class="section faq-section">
+
+      <div class="section-heading">
+
+        <p class="section-number">
+          05
+        </p>
+
+        <h2>
+          Questions about Art Therapy
+        </h2>
+
+      </div>
+
+
+      <div class="faq-list">
+
+        <details open>
+
+          <summary>
+            What happens in the first session?
+          </summary>
+
+          <p>
+            We will meet for an hour and talk about what brings you to
+            therapy. We will both ask questions to see if we can work
+            together. Art materials and images will be available to
+            look at, use and talk about.
+          </p>
+
+        </details>
+
+
+        <details>
+
+          <summary>
+            Do I need to be good at drawing?
+          </summary>
+
+          <p>
+            No. You do not need experience or artistic skill to take
+            part in art therapy. It is about finding new ways to
+            explore difficult situations and complicated feelings.
+          </p>
+
+        </details>
+
+
+        <details>
+
+          <summary>
+            What happens to any art I make?
+          </summary>
+
+          <p>
+            Art therapy is about the process rather than producing a
+            finished artwork. You may sometimes want to keep what you
+            make. Otherwise, work can be securely kept on file in line
+            with professional ethical guidance.
+          </p>
+
+        </details>
+
+
+        <details>
+
+          <summary>
+            What if I don’t want to make art?
+          </summary>
+
+          <p>
+            That is completely fine. There may be sessions when you
+            simply want to talk. This is your time, and sessions can
+            unfold naturally according to what you need.
+          </p>
+
+        </details>
+
+      </div>
+
     </section>
 
-    <section id="book" class="section">
-      <h2>Book</h2>
-      <p>
-        To arrange an initial consultation, please get in touch by email or
-        phone. I’ll usually respond within a few working days.
-      </p>
-      <a href="mailto:Seana@example.com" class="button">Email Seana</a>
+
+    <!-- FEES -->
+    <section id="fees" class="section fees-section">
+
+      <div>
+
+        <p class="section-number">
+          06
+        </p>
+
+        <h2>
+          Fees
+        </h2>
+
+      </div>
+
+
+      <div class="fee-details">
+
+        <p class="fee">
+          £30–£50
+          <span>
+            per session
+          </span>
+        </p>
+
+        <p>
+          Fees vary between £30 and £50 per session.
+          Concession spaces may be available — please ask.
+        </p>
+
+      </div>
+
     </section>
 
-    <section id="contact" class="section contact">
-      <h2>Contact</h2>
-      <p>Email: <a href="mailto:Seana@example.com">Seana@example.com</a></p>
-      <p>Phone: <a href="tel:+447000000000">07000 000000</a></p>
-      <p>Location: Online and in-person sessions available</p>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+
+      <div class="contact-copy">
+
+        <p class="section-number">
+          07
+        </p>
+
+        <h2>
+          Let’s talk
+        </h2>
+
+        <p class="large-copy">
+          Email me to arrange a first session to see how we can
+          collaborate to best support your mental health and wellbeing
+          through art therapy.
+        </p>
+
+        <a
+          href="mailto:arttherapyseana@proton.me"
+          class="contact-email"
+        >
+          arttherapyseana@proton.me
+        </a>
+
+        <p class="location">
+          Online and in-person sessions available
+        </p>
+
+      </div>
+
+
+      <div class="contact-image-wrap">
+
+        <img
+          src="assets/creative-session.jpg"
+          alt="Creative art therapy materials being used"
+          class="contact-image"
+        />
+
+      </div>
+
     </section>
+
   </main>
 
-  <footer>
-    <p>© Seana Wilson Therapy</p>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <div>
+
+      <strong>
+        Seana Wilson
+      </strong>
+
+      <span>
+        Art Psychotherapist
+      </span>
+
+    </div>
+
+    <p>
+      © Seana Wilson
+    </p>
+
   </footer>
+
 
   <script>
     function toggleMenu() {
-      document.getElementById("menu").classList.toggle("open");
+      document
+        .getElementById("menu")
+        .classList
+        .toggle("open");
     }
   </script>
 
 </body>
+
 </html>
